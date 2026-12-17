@@ -1,0 +1,1 @@
+[{"name":"Accuracy","weight":3},{"name":"Factual correctness","weight":3},{"name":"Instruction following","weight":2},{"name":"Tone","weight":1},{"name":"Clarity","weight":1}]

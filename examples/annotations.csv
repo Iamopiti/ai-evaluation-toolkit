@@ -1,0 +1,7 @@
+text,label
+"The delivery arrived on time and the rider was polite.",positive
+"My order was cancelled without any explanation.",negative
+"The app works, nothing special.",neutral
+"Great customer support, they solved my issue quickly.",positive
+"The food was cold when it finally arrived.",negative
+"Average experience overall.",neutral
